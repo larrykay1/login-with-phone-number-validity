@@ -1,0 +1,30 @@
+
+
+.mainProd {
+    /* background-color: red; */
+    width: 900px;
+    margin: auto;
+    display: flex;
+    flex-wrap: wrap;
+    text-align: center;
+    gap:55px;
+    padding: 50px;
+}
+.homeBtn {
+    margin: 7px;
+    padding: 5px;
+    border-radius: 5px;
+    border: 1px solid gray;
+    color: red;
+    background-color: rgb(226, 168, 168);
+
+}
+.linkHome {
+    background-color: rgb(226, 168, 168);
+    margin:3% 5px 0;
+    text-decoration: none;
+    border: 1px solid gray;
+    border-radius: 5px;
+    padding: 4px 7px;
+    color: red;
+}

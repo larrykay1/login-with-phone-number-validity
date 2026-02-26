@@ -1,0 +1,23 @@
+
+
+
+.detailWrapper {
+    width: 500px;
+    margin: auto;
+    padding: 5%;
+    text-align: center;
+    background-color: red;
+    color: white;
+}
+
+.detailLink {
+   
+    margin:3% 5px 0;
+    text-decoration: none;
+    border: 1px solid gray;
+    border-radius: 5px;
+    padding: 4px 7px;
+    color: black;
+    background-color: rgb(226, 168, 168);
+    color: red;
+}

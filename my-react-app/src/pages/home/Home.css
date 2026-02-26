@@ -1,0 +1,22 @@
+
+
+.home{
+    background-color: red;
+    height: 500px;
+    padding: 5%;
+}
+
+.homeWrapper{
+    /* width : 500px; */
+    /* background-color: blue; */
+    display: flex;
+    margin: auto;
+    padding: 55px;
+    gap:5px;
+    justify-self: center;
+}
+
+
+.homebtn {
+    padding: 7px;
+}
